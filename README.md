@@ -1,171 +1,202 @@
-<!--
-  CHAKRADHAR PATIL | GitHub Profile README
-  Repository: chakradhar2006/chakradhar2006
--->
-
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:243B78,100:6D5BCE&height=190&section=header&text=CHAKRADHAR%20PATIL&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=Building%20with%20Data.%20Thinking%20with%20AI.&descAlignY=60&descSize=16" width="100%" alt="Chakradhar Patil profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090E1A,45:263B80,100:7956C8&height=190&section=header&text=CHAKRADHAR%20PATIL&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Building%20with%20Data%20%E2%80%A2%20Thinking%20with%20AI&descAlignY=60&descSize=16" width="100%" alt="Chakradhar Patil banner"/>
 
-  <h3>Python • Data Analytics • SQL • Power BI • AI</h3>
+### Python • Data Analytics • SQL • Power BI • AI
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=8B9CFB&center=true&vCenter=true&width=650&lines=Exploring+data+and+technology;Turning+ideas+into+working+projects;Learning%2C+building%2C+and+improving+every+day" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=9B8CFF&center=true&vCenter=true&width=650&lines=Exploring+Data+Analytics;Building+with+Python+and+SQL;Learning+AI+one+project+at+a+time;Turning+ideas+into+real+projects" alt="Animated typing introduction"/>
 
-  <p>
-    <a href="https://github.com/chakradhar2006">
-      <img src="https://komarev.com/ghpvc/?username=chakradhar2006&label=PROFILE%20VIEWS&color=5965c9&style=for-the-badge" alt="Profile views" />
-    </a>
-    <a href="https://github.com/chakradhar2006?tab=followers">
-      <img src="https://img.shields.io/github/followers/chakradhar2006?label=FOLLOWERS&style=for-the-badge&color=4657a8" alt="GitHub followers" />
-    </a>
-  </p>
+<a href="https://github.com/chakradhar2006">
+  <img src="https://img.shields.io/badge/GitHub-Visit%20Profile-171515?style=for-the-badge&logo=github" alt="GitHub button"/>
+</a>
+<a href="https://www.linkedin.com/in/chakradhar-patil-a97701382/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn button"/>
+</a>
+<a href="mailto:chakradharpatil206@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-6D5BCE?style=for-the-badge&logo=gmail&logoColor=white" alt="Email button"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=chakradhar2006&label=PROFILE%20VIEWS&color=6D5BCE&style=flat-square" alt="Profile views"/>
 
 </div>
 
 ---
 
-## 🧭 01 / Developer Manifest
+## 🧭 About Me
 
-> Curious about how technology works, interested in what data reveals, and motivated by building things that solve real problems.
+I'm **Chakradhar Patil**, a technology learner interested in the intersection of **Data Analytics, Python, SQL and Artificial Intelligence**.
 
-I'm **Chakradhar Patil**, a technology learner exploring the intersection of **Data Analytics, Python, SQL, and AI-powered applications**.
-
-- 📊 Interested in data analysis, insights, and visualization.
+- 📊 Interested in data analysis, data cleaning and visualization.
 - 🐍 Working with Python and Pandas.
-- 🗄️ Learning and practising SQL and database concepts.
-- 📈 Exploring Power BI for data storytelling.
-- 🤝 Enjoy collaborating on projects and learning from real-world challenges.
-- 🚀 Focused on improving my skills by building practical projects.
+- 🗄️ Practising SQL and database concepts.
+- 📈 Exploring Power BI and data storytelling.
+- 🤝 Enjoy collaborating and learning through practical projects.
+- 🚀 Focused on building useful projects and continuously improving.
 
-## 🛰️ 02 / Project Archive
-
-A few projects from my GitHub workspace. Explore the repositories for source code and implementation details.
+## 🚀 Featured Projects
 
 <table>
-  <tr>
-    <td width="50%">
-      <h3>🚦 Smart Traffic Management</h3>
-      <p>An AI-oriented traffic management project exploring digital traffic monitoring and automation. The repository includes Python, YOLO-related detection code, database components, and a web interface.</p>
-      <p><b>Stack:</b> Python · YOLO-related tools · HTML/CSS/JS · Database</p>
-      <a href="https://github.com/chakradhar2006/smart-traffic-management">View repository →</a>
-    </td>
-    <td width="50%">
-      <h3>⚙️ Traffic Management Backend</h3>
-      <p>Backend components for the traffic management project, including Python modules and database-related functionality.</p>
-      <p><b>Stack:</b> Python · Database · Docker</p>
-      <a href="https://github.com/chakradhar2006/traffic-management-backend">View repository →</a>
-      · <a href="https://traffic-management-backend.vercel.app/">Deployment link</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🌐 Personal Portfolio</h3>
-      <p>A personal portfolio repository intended to present my work, background, and future goals.</p>
-      <p><b>Stack:</b> HTML</p>
-      <a href="https://github.com/chakradhar2006/Chakradhar-Portfolio">View repository →</a>
-    </td>
-    <td width="50%">
-      <h3>🔎 More experiments</h3>
-      <p>Browse my repositories for additional experiments, practice work, and collaborative projects.</p>
-      <a href="https://github.com/chakradhar2006?tab=repositories">Explore all repositories →</a>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚦 Smart Traffic Management
+
+An AI-oriented traffic management project exploring traffic monitoring and automation.
+
+**Technologies:** Python, YOLO-related tools, web technologies and database components.
+
+[![Open repository](https://img.shields.io/badge/Explore-Repository-263B80?style=for-the-badge&logo=github)](https://github.com/chakradhar2006/smart-traffic-management)
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ Traffic Management Backend
+
+Backend components for the traffic management project, including Python modules and database-related functionality.
+
+[![Open repository](https://img.shields.io/badge/Explore-Repository-263B80?style=for-the-badge&logo=github)](https://github.com/chakradhar2006/traffic-management-backend)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 Personal Portfolio
+
+A portfolio repository to present my work, background and goals.
+
+[![Open repository](https://img.shields.io/badge/Explore-Repository-263B80?style=for-the-badge&logo=github)](https://github.com/chakradhar2006/Chakradhar-Portfolio)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔎 More Projects
+
+Explore my repositories for experiments, practice work and collaborative projects.
+
+[![All repositories](https://img.shields.io/badge/View-All%20Repositories-6D5BCE?style=for-the-badge&logo=github)](https://github.com/chakradhar2006?tab=repositories)
+
+</td>
+</tr>
 </table>
 
-## 🏆 03 / Achievements & Experience
+## 🏆 Achievements & Experience
 
 - 🥇 **1st Position — Codewars**
-- 🌐 **National-level Future Ready Ops** — participation/achievement
+- 🌐 **National-level Future Ready Ops**
 - 💻 **Cisco Virtual Internship**
 - 🎓 **Internshala Student Ambassador Internship**
 
-## 📜 04 / Certifications & Learning
+## 📜 Certifications
 
 <details>
-  <summary><b>AWS Academy</b></summary>
+<summary><b>☁️ AWS Academy — 1 credential</b> (click to expand)</summary>
+<br/>
 
-  - AWS Academy Graduate — Data Center Technician (Training Badge)
+- AWS Academy Graduate — Data Center Technician (Training Badge)
+
 </details>
 
 <details>
-  <summary><b>Cisco</b></summary>
+<summary><b>🌐 Cisco — 6 credentials</b> (click to expand)</summary>
+<br/>
 
-  - Data Analytics Essentials
-  - Apply AI: Analyze Customer Reviews
-  - Introduction to Modern AI
-  - Python Essentials 1
-  - Python Essentials 2
-  - Career Management Essentials
+- Data Analytics Essentials
+- Cisco Apply AI: Analyze Customer Reviews
+- Introduction to Modern AI
+- Python Essentials 1
+- Python Essentials 2
+- Career Management Essentials
+
 </details>
 
 <details>
-  <summary><b>IBM</b></summary>
+<summary><b>🤖 IBM — 1 credential</b> (click to expand)</summary>
+<br/>
 
-  - Artificial Intelligence Fundamentals
+- Artificial Intelligence Fundamentals
+
 </details>
 
 <details>
-  <summary><b>Anthropic</b></summary>
+<summary><b>🧠 Anthropic — 3 certificates</b> (click to expand)</summary>
+<br/>
 
-  - AI Fluency for Nonprofits — Certificate of Completion
-  - AI Fluency Framework & Foundations — Certificate of Completion
-  - Claude 101 — Certificate of Completion
+- AI Fluency for Nonprofits — Certificate of Completion
+- AI Fluency Framework & Foundations — Certificate of Completion
+- Claude 101 — Certificate of Completion
+
 </details>
 
-## ⚔️ 05 / Technical Arsenal
+> Want to add certificate verification? Replace each certificate title with its official credential URL when you have it. I have not invented certificate links.
 
-| Domain | Technologies |
-| --- | --- |
-| Programming | Python, C, C++ (fundamentals) |
-| Data Analysis | Pandas, data cleaning, exploratory analysis |
-| Databases | SQL, Oracle SQL |
-| Visualization | Power BI |
-| Web fundamentals | HTML, CSS, JavaScript (project exposure) |
-| Tools | Git, GitHub, Jupyter Notebook |
+## ⚔️ Technical Skills
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,git,github,mysql" alt="Technology icons" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,git,github,mysql" alt="Technology icons"/>
 </p>
 
-## 🧠 06 / Current Learning Journey
+| Area | Skills |
+|---|---|
+| Programming | Python, C and C++ fundamentals |
+| Data Analytics | Pandas, data cleaning, exploratory analysis |
+| Databases | SQL, Oracle SQL |
+| Visualization | Power BI |
+| Web fundamentals | HTML, CSS, JavaScript project exposure |
+| Tools | Git, GitHub, Jupyter Notebook |
 
-- Strengthening Python for data analysis.
-- Practising SQL queries and database concepts.
-- Improving dashboard design and data storytelling with Power BI.
-- Exploring practical AI and machine-learning applications.
-- Building projects that demonstrate problem-solving, not just tutorials.
-
-## 📊 07 / GitHub Activity
+## 📊 GitHub Statistics
 
 <div align="center">
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=chakradhar2006&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B9CFB&icon_color=6D8BFF&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chakradhar2006&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B9CFB&text_color=C9D1D9" alt="Top languages" />
+<a href="https://github.com/chakradhar2006">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=chakradhar2006&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=6D8BFF&text_color=C9D1D9" alt="GitHub statistics"/>
+</a>
+<a href="https://github.com/chakradhar2006">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chakradhar2006&layout=compact&hide_border=true&bg_color=0D1117&title_color=9B8CFF&text_color=C9D1D9" alt="Most used languages"/>
+</a>
 
-  <br/>
+<br/>
 
-  <img width="90%" src="https://streak-stats.demolab.com?user=chakradhar2006&hide_border=true&background=0D1117&ring=6D8BFF&fire=8B9CFB&currStreakLabel=8B9CFB&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
+<img width="90%" src="https://streak-stats.demolab.com?user=chakradhar2006&hide_border=true&background=0D1117&ring=6D8BFF&fire=9B8CFF&currStreakLabel=9B8CFF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
 
 </div>
 
-## 🐍 08 / Contribution Trail
+## 🐍 Contribution Trail
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/chakradhar2006/chakradhar2006/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+
+<!-- This image is generated by the GitHub Actions workflow in .github/workflows/snake.yml -->
+<img src="https://raw.githubusercontent.com/chakradhar2006/chakradhar2006/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake"/>
+
 </div>
 
-## 🤝 09 / Connect & Collaborate
-
-I'm interested in learning, collaborating on meaningful projects, and connecting with people working in data, Python, and technology.
-
-- 💻 GitHub: [@chakradhar2006](https://github.com/chakradhar2006)
-- 💼 LinkedIn: [Chakradhar Patil](https://www.linkedin.com/in/chakradhar-patil-a97701382/)
-- 📧 Email: [chakradharpatil206@gmail.com](mailto:chakradharpatil206@gmail.com)
+## 🤝 Connect With Me
 
 <div align="center">
 
-  <h3>“Learn continuously. Build meaningfully. Improve relentlessly.”</h3>
+<a href="https://www.linkedin.com/in/chakradhar-patil-a97701382/">
+  <img src="https://img.shields.io/badge/LinkedIn-Open%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Open LinkedIn profile"/>
+</a>
+<a href="mailto:chakradharpatil206@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Send%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email"/>
+</a>
+<a href="https://github.com/chakradhar2006">
+  <img src="https://img.shields.io/badge/GitHub-My%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="Open GitHub profile"/>
+</a>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D5BCE,55:243B78,100:0B1020&height=110&section=footer" width="100%" alt="Blue purple footer banner" />
+<details>
+<summary><b>📩 Click here to reveal my contact details</b></summary>
+<br/>
+
+- **Email:** [chakradharpatil206@gmail.com](mailto:chakradharpatil206@gmail.com)
+- **LinkedIn:** [Chakradhar Patil](https://www.linkedin.com/in/chakradhar-patil-a97701382/)
+- **GitHub:** [@chakradhar2006](https://github.com/chakradhar2006)
+
+</details>
+
+### “Learn continuously. Build meaningfully. Improve relentlessly.”
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7956C8,55:263B80,100:090E1A&height=110&section=footer" width="100%" alt="Footer banner"/>
 
 </div>
